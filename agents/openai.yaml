@@ -1,0 +1,13 @@
+interface:
+  display_name: Seedance 2.5 分镜导演台
+  short_description: 按剧本逐字保留对白，优化粗分镜并生成可复制的八段式逐镜提示词
+  default_prompt: 用 $seedance-25 根据我的创意、素材或剧本做分镜，按任务选择单镜生成或同条多镜，并用八段式逐镜输出。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
